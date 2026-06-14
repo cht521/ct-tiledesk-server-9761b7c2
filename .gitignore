@@ -1,0 +1,14 @@
+node_modules
+config/.firebase-key
+.env.list
+data
+.firebasekey-pre.json
+.firebasekey.json
+.env*
+copyfiles
+logs
+CLAUDE.md
+.claude
+.idea
+**/.DS_Store
+docs/openapi/*
